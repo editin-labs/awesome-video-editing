@@ -95,6 +95,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Aegisub](https://github.com/TypesettingTools/Aegisub) - Styled subtitles and karaoke captions (.ass). `OSS`
 - [Subtitle translator](https://editin.app/tools/subtitle-translator?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Translate an SRT or VTT file into 21 languages in the browser. The times stay the same. `Free`
 - [TikTok and YouTube transcript](https://editin.app/tools/transcript?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Get the full transcript of a TikTok or YouTube video, with times, from its link. `Free`
+- [Caption Preflight](https://kit.chcbz.net/caption-preflight/) - Check SRT line length, reading speed and overlaps before delivery, then download a CSV of findings without uploading the file. `Free`
 
 ## Fonts
 
