@@ -17,6 +17,15 @@ Thank you for your help. Please follow these rules.
 4. Write the description in one or two short sentences. Do not use words like "best" or "amazing".
 5. Open one pull request for each entry. Tell us why the entry is useful in the pull request.
 
+## What happens next
+
+An automatic check reads each pull request. It checks the format, the section, the link and the description.
+
+- If the entry passes, the check merges it. No person needs to approve it.
+- If the entry does not pass, the check writes the problems in a comment. Update the pull request, and the check runs again.
+
+We remove an entry later if it does not obey the rules above.
+
 ## How to remove an entry
 
 If a link is broken or a tool is not free now, open an issue or a pull request with the reason.
