@@ -45,6 +45,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Flowblade](https://github.com/jliljebl/flowblade) - A fast multitrack editor for Linux. `OSS`
 - [Pitivi](https://www.pitivi.org) - A clean, simple editor for Linux. `OSS`
 - [Blender](https://www.blender.org) - The 3D app also has a video sequence editor. `OSS`
+- [Vidmoat](https://www.vidmoat.com) - A hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, and render MP4. Also works on Telegram (@vidmoat_bot) and from AI agents over MCP. `Free plan`
 
 ## Motion graphics and animation
 
