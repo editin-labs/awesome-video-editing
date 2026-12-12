@@ -126,6 +126,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Cap](https://github.com/CapSoftware/Cap) - An open source alternative to Loom. `OSS`
 - [ShareX](https://getsharex.com) - Screen capture and screen recording for Windows. `OSS`
 - [Kap](https://getkap.co) - A simple screen recorder for macOS. `OSS`
+- [YapCam Floating Teleprompter](https://github.com/founden-bot/yapcam-floating-teleprompter) - Browser extension and OBS dock that show a voice-following teleprompter next to your camera while you record or stream. `OSS`
 
 ## Video from code
 
