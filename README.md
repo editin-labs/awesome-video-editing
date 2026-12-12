@@ -149,6 +149,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Lots of Sounds MCP](https://www.lotsofsounds.com/docs/mcp?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Lets Claude, Cursor and other AI agents search and download CC0 sound effects. `Free plan`
 - [editin-record](https://github.com/editin-labs/editin-record) - An MCP server that lets Claude use your web app and record a clean demo video. `OSS`
 - [editin-live](https://github.com/editin-labs/editin-live) - An MCP server that edits live streams and video links. `OSS`
+- [editin-news](https://github.com/editin-labs/editin-news) - An MCP server for newsrooms. It searches a video archive by what people said and cuts the first version of a news package. `OSS`
 
 ## Convert, compress and cut
 
