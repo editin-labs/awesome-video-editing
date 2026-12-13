@@ -70,7 +70,8 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Pixabay sound effects](https://pixabay.com/sound-effects/) - Free sound effects under the Pixabay licence. `Free`
 - [Mixkit](https://mixkit.co/free-sound-effects/) - Free sound effects for video. `Free`
 - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk) - More than 30,000 sounds from the BBC archive. Free only for personal, educational and research use. `Free`
-
+- [SFXORIA](https://sfxoria.com/) - Free sound effects for video editing, games and podcasts, including AI-generated audio. Browser previews, free commercial use and no attribution required. Free account required for downloads, limited to 100 per rolling 24 hours. `Free`
+  
 ## Music
 
 - [YouTube Audio Library](https://www.youtube.com/audiolibrary) - Free music and sound effects for YouTube videos. `Free`
