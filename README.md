@@ -157,6 +157,8 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Shutter Encoder](https://www.shutterencoder.com) - Convert, compress, make proxies and more, with an easy interface on FFmpeg. `Free`
 - [LosslessCut](https://github.com/mifi/lossless-cut) - Cut and join video with no loss of quality and no new encode. `OSS`
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - Download video from many websites. Download only video that you have the right to use. `OSS`
+- [Offline GIF Editor](https://offlinegifeditor.com/) - Client-side browser GIF, WebP, APNG, and MP4 editor, cropper, and compressor with zero uploads. `Free`
+
 
 ## Guides and specs
 
