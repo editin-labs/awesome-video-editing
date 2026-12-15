@@ -150,6 +150,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [editin-record](https://github.com/editin-labs/editin-record) - An MCP server that lets Claude use your web app and record a clean demo video. `OSS`
 - [editin-live](https://github.com/editin-labs/editin-live) - An MCP server that edits live streams and video links. `OSS`
 - [editin-news](https://github.com/editin-labs/editin-news) - An MCP server for newsrooms. It searches a video archive by what people said and cuts the first version of a news package. `OSS`
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - An MCP server that turns long videos into captioned vertical shorts: Claude reads the transcript, picks the moments and cuts them on your machine. Needs uv and FFmpeg. `OSS`
 
 ## Convert, compress and cut
 
