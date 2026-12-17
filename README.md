@@ -126,6 +126,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Cap](https://github.com/CapSoftware/Cap) - An open source alternative to Loom. `OSS`
 - [ShareX](https://getsharex.com) - Screen capture and screen recording for Windows. `OSS`
 - [Kap](https://getkap.co) - A simple screen recorder for macOS. `OSS`
+- [Marly Studio](https://marly.studio) - Turns Twitch, Kick, and TikTok stream VODs into 9:16 vertical Shorts with AI highlight detection and captions. `Free`
 
 ## Video from code
 
