@@ -47,6 +47,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Blender](https://www.blender.org) - The 3D app also has a video sequence editor. `OSS`
 - [Vidmoat](https://www.vidmoat.com) - A hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, and render MP4. Also works on Telegram (@vidmoat_bot) and from AI agents over MCP. `Free plan`
 - [Orkas (VideoStudio)](https://orkas.ai/agents/video-studio/?source=gh_editinvideo) - Trim and reframe existing footage, add captions, and export an MP4 from the desktop app. Optional generation services may cost extra. `Free plan`
+- [Magic Hour AI Video Editor](https://magichour.ai/products/ai-video-editor) - Browser-based AI video editor to remove objects, replace backgrounds, add elements, or restyle clips with text prompts, with no signup required to try. `Free plan`
 
 ## Motion graphics and animation
 
