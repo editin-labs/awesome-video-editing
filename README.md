@@ -163,6 +163,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Video safe zones](https://github.com/editin-labs/video-safe-zones) - Safe zone overlays and pixel margins for TikTok, Reels and Shorts, with video sizes for each platform. `OSS`
 - [Safe zone checker](https://editin.app/tools/safe-zones?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Put your own picture or video in a TikTok, Reels or Shorts frame and see what the buttons cover. `Free`
 - [FFmpeg documentation](https://ffmpeg.org/documentation.html) - The full list of FFmpeg options and filters. `Free`
+- [Spokesperson Script Timer](https://www.spokesx.com/tools/ai-spokesperson-script-timer) - Time 15s to 60s spoken video scripts at 130, 150 and 170 WPM and run a pre-publish delivery checklist in the browser without signing up. `Free`
 
 ## Contribute
 
