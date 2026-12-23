@@ -86,6 +86,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Auphonic](https://auphonic.com) - Sets the loudness, removes noise and levels voices. `Free plan`
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Removes noise from speech in real time. `OSS`
 - [Demucs](https://github.com/facebookresearch/demucs) - Splits a song into voice, drums, bass and other parts. `OSS`
+- [Sharpy LUFS meter](https://sharpy.live/tools/lufs-meter) - Measure the loudness and true peak of a video or sound file in the browser, and see what each platform does with it. The file is not uploaded. `Free`
 
 ## Captions and transcripts
 
