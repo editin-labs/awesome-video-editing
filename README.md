@@ -47,8 +47,9 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Blender](https://www.blender.org) - The 3D app also has a video sequence editor. `OSS`
 - [Vidmoat](https://www.vidmoat.com) - A hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, and render MP4. Also works on Telegram (@vidmoat_bot) and from AI agents over MCP. `Free plan`
 - [Orkas (VideoStudio)](https://orkas.ai/agents/video-studio/?source=gh_editinvideo) - Trim and reframe existing footage, add captions, and export an MP4 from the desktop app. Optional generation services may cost extra. `Free plan`
+- [OpenReel Video](https://freewebapp.pages.dev/openreel-video) - A video editor that runs in the browser, with a timeline for trimming and arranging clips. `Free`
 
-## Motion graphics and animation
+  ## Motion graphics and animation
 
 - [Blender](https://www.blender.org) - 3D, motion graphics, compositing and 2D animation. `OSS`
 - [Natron](https://natrongithub.github.io) - A node-based compositor for VFX and motion graphics. `OSS`
