@@ -70,6 +70,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Pixabay sound effects](https://pixabay.com/sound-effects/) - Free sound effects under the Pixabay licence. `Free`
 - [Mixkit](https://mixkit.co/free-sound-effects/) - Free sound effects for video. `Free`
 - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk) - More than 30,000 sounds from the BBC archive. Free only for personal, educational and research use. `Free`
+- [REVUPSOUND](https://www.revupsound.com/free-sound-effects) - 355 free sound effects as WAV files: clicks, typing, whooshes, impacts and creatures. No account or credit needed. `Free`
 
 ## Music
 
