@@ -126,6 +126,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Cap](https://github.com/CapSoftware/Cap) - An open source alternative to Loom. `OSS`
 - [ShareX](https://getsharex.com) - Screen capture and screen recording for Windows. `OSS`
 - [Kap](https://getkap.co) - A simple screen recorder for macOS. `OSS`
+- [Glide](https://github.com/CoderPiyush07/glide) - Free, open-source screen recorder for Windows with auto-zoom on clicks, a smoothed cursor and offline captions. `OSS`
 
 ## Video from code
 
